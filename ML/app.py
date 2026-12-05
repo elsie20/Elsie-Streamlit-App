@@ -7,7 +7,7 @@ import streamlit as st
 
 from preprocessing import clean_credit_data  # noqa: F401  (needed to load the saved pipeline)
 MODEL_PATH = Path(__file__).parent / "model.joblib"
-st.set_page_config(page_title="Credit Default Risk", page_icon="💳", layout="centered")
+st.set_page_config(page_title="Credit Default Risk", layout="centered")
 
 
 @st.cache_resource
