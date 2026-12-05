@@ -12,7 +12,7 @@ st.set_page_config(page_title="Credit Default Risk", page_icon="💳", layout="c
 
 @st.cache_resource
 def load_model():
-    return joblib.load("model.joblib")
+    return joblib.load(MODEL_PATH)
 
 
 artifact = load_model()
