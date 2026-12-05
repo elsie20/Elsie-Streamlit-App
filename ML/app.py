@@ -1,11 +1,12 @@
 
 """Streamlit app: Credit default risk predictor."""
+from pathlib import Path
 import joblib
 import pandas as pd
 import streamlit as st
 
 from preprocessing import clean_credit_data  # noqa: F401  (needed to load the saved pipeline)
-
+MODEL_PATH = Path(__file__).parent / "model.joblib"
 st.set_page_config(page_title="Credit Default Risk", page_icon="💳", layout="centered")
 
 
